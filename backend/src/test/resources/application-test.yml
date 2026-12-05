@@ -1,0 +1,20 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:zooniq_test;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DEFAULT_NULL_ORDERING=HIGH;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+app:
+  jwt:
+    secret: test-jwt-secret-key-at-least-64-characters-long-for-hmac-sha256-signing
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  admin:
+    email: admin@zooniq.in
+    password: TestAdminPassword123!
+  upload:
+    dir: ./target/test-uploads
